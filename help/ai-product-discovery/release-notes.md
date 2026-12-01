@@ -2,9 +2,9 @@
 title: AI 제품 검색 릴리스 노트
 description: 카탈로그 및 PDP 강화 기능, 수정 사항, 업그레이드 지침, 지원되는 Commerce 버전 및 알려진 문제에 대한 AI 제품 검색 릴리스 정보를 검토하십시오.
 feature: Release Notes
-source-git-commit: ed404fb8515374a33116ccc811c96548fb14dd35
+source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
 workflow-type: tm+mt
-source-wordcount: '734'
+source-wordcount: '763'
 ht-degree: 0%
 ---
 # AI 제품 검색 릴리스 정보
@@ -17,11 +17,19 @@ ht-degree: 0%
 
 ## 릴리스 2.1.3 {#release-2-1-3}
 
-*2026년 11월 30일*
+*2026년 11월 26일*
 
 [!BADGE 지원됨]{type=Informative tooltip="지원됨"} [!DNL Adobe Commerce] 2.4.9, 2.4.8, 2.4.7(PHP 8.3 ~ 8.5). [!DNL Adobe Commerce as a Cloud Service]
 
 버전 2.1.3은 제품 세부 정보 페이지 풍부화와 카탈로그 풍부화를 **AI 제품 검색**&#x200B;이라는 새 관리 메뉴 항목에 결합합니다. 또한 지원이 [!DNL Adobe Commerce as a Cloud Service]까지 확장되었습니다.
+
+### 새로운 기능 {#new-features-2-1-3}
+
+![새로 만들기](../assets/new.svg) **제품 세부 정보 페이지 보강은 일반적으로 사용할 수 있습니다**.
+
+### 수정 사항 및 향상된 기능 {#fixes-2-1-3}
+
+![해결된 문제](../assets/fix.svg) **[!DNL Adobe Brand Visibility]이름 지정**—제품 편집 페이지에서 보강된 특성의 확인란이 이제 **[!UICONTROL Override Adobe Brand Visibility provided]**&#x200B;을(를) 읽습니다.
 
 ## 릴리스 2.1.2 {#release-2-1-2}
 

@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 43d0b6e49ef882ec365442c8f4f720af0080feea
+source-git-commit: 9036174783322b99f30951561e34fb21e211e32e
 workflow-type: tm+mt
-source-wordcount: '3172'
+source-wordcount: '3151'
 ht-degree: 0%
 ---
 # 카탈로그 강화
@@ -132,11 +132,7 @@ Commerce 인스턴스와 연결된 Adobe IMS 조직은 일반적으로 [!DNL Ado
 
 >[!NOTE]
 >
->**[!UICONTROL AI Product Discovery]** 메뉴에도 **[!UICONTROL Product Details Page Enrichment (Beta)]**&#x200B;이(가) 나열됩니다. 제품 세부 사항 페이지 보강은 베타 버전이며 아직 사용 단계는 아닙니다.
-
->[!NOTE]
->
->**[!UICONTROL AI Product Discovery]** 메뉴에도 **[!UICONTROL Product Details Page Enrichment (Beta)]**&#x200B;이(가) 나열됩니다. 제품 세부 사항 페이지 보강은 베타 버전이며 아직 사용 단계는 아닙니다.
+>**[!UICONTROL AI Product Discovery]** 메뉴에는 제품 세부 정보 페이지에 대한 데이터 보강 제안을 검토할 수 있는 **[!UICONTROL Product Details Page Enrichment]**&#x200B;도 나열됩니다.
 
 ### 카탈로그 보강 구성 {#configure-catalog-enrichment}
 
