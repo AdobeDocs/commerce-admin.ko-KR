@@ -3,8 +3,7 @@ user-guide-title: AI 제품 검색 안내서
 user-guide-description: 카탈로그 보강 및 PDP 보강이 어떻게 구매자 중심의 카피와 구조화된 제품 데이터를 통해 AI 지원 제품 검색을 개선하는지 알아봅니다.
 breadcrumb-title: AI 제품 검색
 role: Admin, User, Leader
-hide: true
-source-git-commit: cca999f7d8ca57f1c391f4abc7b332cf27418292
+source-git-commit: d7f76f5d76e234a94fa356b7d3488e29040bd12f
 workflow-type: tm+mt
 source-wordcount: '57'
 ht-degree: 5%
