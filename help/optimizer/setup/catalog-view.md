@@ -1,9 +1,9 @@
 ---
 title: 카탈로그 보기
-description: 카탈로그 보기가 무엇이며 이를 만들어 비즈니스 구조, 정책 및 가격별로 제품 카탈로그를 구성하는 방법에 대해 알아봅니다.
+description: 카탈로그 보기가 무엇인지, B2C 및 B2B 프로젝트에 대해 카탈로그 보기를 만들어 비즈니스 구조, 정책 및 가격별로 제품 카탈로그를 구성하는 방법에 대해 알아봅니다.
 role: Admin, Developer
 recommendations: noCatalog
-badgeSaas: label="SaaS만" type="Positive" url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="CCDM으로 프로비저닝된 Adobe Commerce as a Cloud Service 인스턴스(Adobe 관리 SaaS 인프라)에만 적용됩니다."
+badgeSaas: label="SaaS만" type="Positive" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="CCDM으로 프로비저닝된 Adobe Commerce as a Cloud Service 인스턴스(Adobe 관리 SaaS 인프라)에만 적용됩니다."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8fbcfcdeb13c452a45e872d939e129703ac5abab
+source-git-commit: e0d8136c987c9896a5474ed390b54917023f21b7
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -72,9 +72,9 @@ B2C 구현에서 카탈로그 보기를 수동으로 구성해야 하는 경우 
 1. [가격 장부 가용성을 구성](pricebooks.md)하여 관련 가격 장부를 카탈로그 보기와 연결합니다.
 1. 카탈로그 보기를 만듭니다.
 
-## B2B 카탈로그 보기
+## B2B 공유 카탈로그에 대한 카탈로그 보기 관리
 
-B2B 구현의 경우 기본 동기화는 Commerce Foundation의 B2B 구성에서 카탈로그 보기, 정책 및 가격 장부를 생성합니다. CCDM에서 중복 구조를 수동으로 만드는 대신 Commerce Foundation에서 기본 B2B 카탈로그 및 회사 관계를 관리합니다.
+B2B 구현의 경우 기본 동기화는 B2B 회사의 카탈로그 보기, 정책 및 가격 책자와 Commerce Foundation의 공유 카탈로그 구성을 생성합니다. CCDM에서 중복 구조를 수동으로 만드는 대신 Commerce Foundation에서 기본 B2B 카탈로그 및 회사 관계를 관리합니다.
 
 설치 지침은 [공유 카탈로그 만들기](../../b2b/catalog-shared-create.md) 및 [공유 카탈로그에 회사 할당](../../b2b/catalog-shared-assign-companies.md)을 참조하십시오.
 
@@ -127,7 +127,7 @@ B2B 구현의 경우 동기화에 의해 생성된 카탈로그 구조가 의도
 
 ## 관련 콘텐츠
 
-- [Adobe Commerce as a Cloud Service 시작하기](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/getting-started)
+- [Adobe Commerce as a Cloud Service 시작하기](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/getting-started)
 - [Adobe Commerce B2B 공유 카탈로그 개요](../../b2b/catalog-shared.md)
-- [Adobe Commerce as a Cloud Service 릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)
+- [Adobe Commerce as a Cloud Service 릴리스 노트](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/release-notes)
 - [카탈로그 동기화](data-sync.md)
