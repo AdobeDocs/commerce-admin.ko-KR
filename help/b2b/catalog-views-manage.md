@@ -2,7 +2,7 @@
 title: 카탈로그 보기 구성 관리
 description: B2B 공유 카탈로그에 대해 만들어진 Adobe Commerce Optimizer 카탈로그 보기를 검토하고 이를 보호하는 제한된 액세스 키를 할당하는 방법을 알아봅니다.
 feature: B2B, Companies, Catalog Management
-last-update: 2026-11-11
+last-update: 2026-12-01
 badgePaas: label="PaaS만" type="Informative" url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -34,7 +34,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
+source-git-commit: 730d8ced2b31e7fee8865f93911a37a990b4a425
 workflow-type: tm+mt
 source-wordcount: '443'
 ht-degree: 0%
