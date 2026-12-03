@@ -1,7 +1,7 @@
 ---
 title: Commerce 계정 만들기 및 액세스
 description: '[!DNL Commerce] 계정을 만들고, Adobe ID으로 로그인하고, MAGE ID를 연결하고, 암호를 재설정하고, 신뢰할 수 있는 사용자와 계정 액세스를 공유하는 방법에 대해 알아봅니다.'
-badgePaas: label="PaaS만" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."
+badgePaas: label="PaaS만" type="Informative" url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."
 exl-id: 45f938c8-9bd9-4bd3-ac12-cce722a61e03
 feature: User Account
 TQID: 'https://experienceleague.adobe.com/yLnMGRFDtzHhx0bEg5QhKJWc2cr-psvuq9RMEhbHX0s'
@@ -56,7 +56,7 @@ ht-degree: 0%
 - [!DNL Commerce] 조직을 찾는 방법을 포함하여 [계정 소유권 및 라이선스](#account-ownership-and-licenses)가 액세스 및 지원 권한에 어떤 영향을 미치는지 확인하세요.
 - 계정에 대한 액세스 권한을 공유합니다.
 
-[첫 번째 지원 사례를 제출](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)하거나 특정 상점 외부에서 Adobe Commerce 관계를 관리하려면 [!DNL Commerce] 계정을 만들거나 액세스하세요.
+[첫 번째 지원 사례를 제출](https://experienceleague.adobe.com/ko/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)하거나 특정 상점 외부에서 Adobe Commerce 관계를 관리하려면 [!DNL Commerce] 계정을 만들거나 액세스하세요.
 
 [[!DNL Commerce] 계정 로그인 페이지](https://account.magento.com/customer/account/login)에서 [!DNL Commerce] 계정에 액세스하세요. 사용할 수 있는 정보 및 서비스는 계정 소유권, 권한 및 조직의 권한에 따라 다릅니다.
 
@@ -107,7 +107,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->계정을 만든 후에는 Adobe에서 [Adobe ID에 대한 2단계 인증을 설정하는 것이 좋습니다](https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html).
+>계정을 만든 후에는 Adobe에서 [Adobe ID에 대한 2단계 인증을 설정하는 것이 좋습니다](https://helpx.adobe.com/kr/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html).
 
 ## [!DNL Commerce] 계정에 로그인 {#sign-in-to-your-commerce-account}
 
@@ -159,7 +159,7 @@ Magento 계정이라고도 하는 클래식 [!DNL Commerce] 계정은 MAGE ID와
 | Adobe ID이 있지만 아직 MAGE ID가 없음 | 다른 Adobe 제품만 사용하거나 [!DNL Commerce] 계정 로그인 페이지에서 로그인한 적이 없습니다. | Adobe ID을 사용하여 [Adobe Commerce 계정](https://account.magento.com/customer/account/login)에 로그인합니다. | 로그인에 성공하면 [!DNL Commerce] 계정 및 MAGE ID가 만들어집니다. | MAGE ID가 자동으로 생성되고 연결됩니다. |
 | 이전 MAGE ID를 가진 이전 [!DNL Commerce] 고객 | 기존 MAGE ID는 있지만 Adobe ID은 없음 | 기존 MAGE ID와 동일한 이메일을 사용하여 <https://account.adobe.com>에서 Adobe ID 만들기 | **[!UICONTROL Sign in with Adobe ID]**&#x200B;을(를) 사용하여 [[!DNL Commerce] 계정 로그인 페이지](https://account.magento.com/customer/account/login)에 로그인 | 기존 MAGE ID가 새 Adobe ID에 연결됨 |
 | 새 소유자 또는 이메일 주소로 계정 전송 | 올바른 경로는 현재 소유자 및 새 소유자에게 이미 Adobe ID 및 MAGE ID가 있는지 여부에 따라 다릅니다 | [Adobe Commerce 계정 전송](commerce-account-transfer.md)에서 전송 유형을 식별합니다. 일부 전송 경로는 임시 이메일 주소를 사용합니다. | Adobe ID 이메일 변경이 완료되면 새 소유자가 지원 요청을 제출하여 지원에서 계정 레코드를 업데이트할 수 있습니다. | 새 소유자에게 [!DNL Commerce] 계정이 있습니다. 클라우드 프로젝트 소유권은 변경되지 않습니다. |
-| 클라우드 프로젝트 로그인만 사용(accounts.magento.cloud) | 클라우드 프로젝트에 액세스할 수 있지만 클래식 [!DNL Commerce] 계정은 액세스할 수 없습니다. | 클라우드 프로젝트용 Adobe ID을 계속 사용 | 마켓플레이스/라이선스가 필요한 경우 동일한 Adobe ID을 사용하여 [[!DNL Commerce] 계정 로그인 페이지](https://account.magento.com/customer/account/login)에도 로그인하십시오. | 클래식 [!DNL Commerce] 계정 및 MAGE ID가 만들어지고 Adobe ID에 연결됩니다. 클라우드 프로젝트 액세스는 별도로 유지됩니다. Accounts.magento.cloud 및 Magento.com 로그인을 연결하려면 [Magento.com 연결 및 accounts.magento.cloud 계정 로그인](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/faq/linking-magento-com-and-accounts-magento-cloud-account-logins)을 참조하십시오. |
+| 클라우드 프로젝트 로그인만 사용(accounts.magento.cloud) | 클라우드 프로젝트에 액세스할 수 있지만 클래식 [!DNL Commerce] 계정은 액세스할 수 없습니다. | 클라우드 프로젝트용 Adobe ID을 계속 사용 | 마켓플레이스/라이선스가 필요한 경우 동일한 Adobe ID을 사용하여 [[!DNL Commerce] 계정 로그인 페이지](https://account.magento.com/customer/account/login)에도 로그인하십시오. | 클래식 [!DNL Commerce] 계정 및 MAGE ID가 만들어지고 Adobe ID에 연결됩니다. 클라우드 프로젝트 액세스는 별도로 유지됩니다. Accounts.magento.cloud 및 Magento.com 로그인을 연결하려면 [Magento.com 연결 및 accounts.magento.cloud 계정 로그인](https://experienceleague.adobe.com/ko/docs/commerce-knowledge-base/kb/faq/linking-magento-com-and-accounts-magento-cloud-account-logins)을 참조하십시오. |
 
 [!DNL Commerce] 권한이 필요한데 MAGE ID가 없는 경우 해당 권한과 연결된 전자 메일 주소를 사용하는 Adobe ID으로 [[!DNL Commerce] account](https://account.magento.com/customer/account/login)에 로그인하십시오. MAGE ID 또는 권한이 여전히 표시되지 않으면 지원 센터 또는 계정 소유자에게 문의하십시오.
 
@@ -174,7 +174,7 @@ Magento 계정이라고도 하는 클래식 [!DNL Commerce] 계정은 MAGE ID와
 - 계정 소유자가 아닌 경우 먼저 [계정을 만든 다음 [!DNL Commerce] 계정](#create-a-commerce-account)을(를) 계정 소유자에게 [공유 액세스 권한](#providing-shared-access-to-your-commerce-account)을 부여하도록 요청하여 계정에 대한 액세스 권한을 제한합니다.
 - 계정 소유자가 2022년 8월 이후 로그인하지 않은 경우 MAGE ID와 동일한 이메일 주소로 Adobe ID을 만들어야 합니다. 공유 액세스 권한을 부여하려면 먼저 Adobe ID을 MAGE ID에 연결해야 합니다. [계정에 로그인 [!DNL Commerce] 계정](#sign-in-to-your-commerce-account)을 참조하세요.
 - 계정 소유자가 회사를 떠났거나, 더 이상 계정에 액세스할 수 없거나, 계정을 다른 전자 메일 주소로 전송해야 하는 경우 [계정 전송 프로세스](commerce-account-transfer.md)를 사용하여 소유권을 새 연락처 또는 전자 메일 주소로 이동합니다.
-- [지원 사례](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)을(를) 제출할 때 [!DNL Commerce] 조직을 찾을 수 없는 경우 다음을 확인하십시오.
+- [지원 사례](https://experienceleague.adobe.com/ko/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)을(를) 제출할 때 [!DNL Commerce] 조직을 찾을 수 없는 경우 다음을 확인하십시오.
   - 올바른 조직을 선택했는지 확인합니다.
   - 계정에 필요한 지원 권한이 있는지 확인합니다.
   - 둘 다 올바른 경우 지원 센터 또는 계정 소유자에게 연락하여 계정과 조직 간의 연관성을 조사하십시오.
@@ -202,4 +202,4 @@ Magento 계정이라고도 하는 클래식 [!DNL Commerce] 계정은 MAGE ID와
 >- [계정 공유 [!DNL Commerce] 계정](commerce-account-share.md)—신뢰할 수 있는 사용자에게 제한된 액세스 권한 부여
 >- [Adobe Commerce 계정 양도](commerce-account-transfer.md)—새 연락처 또는 전자 메일 주소로 소유권 이동
 >- [계정 보안 [!DNL Commerce] 계정](commerce-account-secure.md)—이중 인증 사용
->- [Adobe Commerce용 Experience League 지원 사용 안내서](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)—지원 사례를 제출하고 관리합니다.
+>- [Adobe Commerce용 Experience League 지원 사용 안내서](https://experienceleague.adobe.com/ko/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)—지원 사례를 제출하고 관리합니다.
