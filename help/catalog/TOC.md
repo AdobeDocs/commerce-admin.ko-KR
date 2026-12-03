@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerce 및 Magento Open Source 관리자와 전�
 breadcrumb-title: 카탈로그 관리
 role: Admin, Leader, User
 feature: Catalog Management
-source-git-commit: 58face244f8963cdd5eb8da355f60c34e223b591
+source-git-commit: 0e60b2175ace55a37507a68444b5afca807cb631
 workflow-type: tm+mt
-source-wordcount: '252'
+source-wordcount: '250'
 ht-degree: 1%
 ---
 
@@ -87,7 +87,6 @@ ht-degree: 1%
     + [디자인](settings-advanced-design.md)
     + [자동 설정](product-autosettings.md)
     + [선물 옵션](product-gift-options.md)
-    + [카탈로그 강화](catalog-enrichment.md)
 + 제품 속성 {#product-attributes}
   + [속성 개요](product-attributes.md)
   + [속성 입력 유형](attributes-input-types.md)
@@ -97,4 +96,4 @@ ht-degree: 1%
     + [속성 만들기 및 삭제](attribute-product-create.md)
     + [벌크 업데이트](bulk-product-attribute-update.md)
     + [속성 집합](attribute-sets.md)
-+ [관리 사용 안내서로 돌아가기](https://experienceleague.adobe.com/ko/docs/commerce-admin/user-guides/home)
++ [관리 사용 안내서로 돌아가기](https://experienceleague.adobe.com/en/docs/commerce-admin/user-guides/home)
