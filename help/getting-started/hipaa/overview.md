@@ -42,13 +42,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ae2baff593e99593826d93101aba6a7f7e5d36bb
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: 2658
+source-wordcount: '2660'
 ht-degree: 1%
-
 ---
-
 # Adobe Commerce의 HIPAA 준비
 
 {{ee-feature}}
@@ -354,4 +352,4 @@ HIPAA 요구 사항을 준수하기 위해 Adobe Commerce에서 지원하는 일
 
 - **[고급 보고 서비스 설정](../../getting-started/business-intelligence.md)**—분석 및 보고에 PHI를 사용하지 않도록 이 구성 설정을 사용하지 않습니다.
 
-- **[카탈로그 보강](../../catalog/catalog-enrichment.md)**—이 기능은 HIPAA 준비 경계 외부에서 상점 및 카탈로그 신호를 분석하는 비 HIPAA 준비 AI 서비스([!DNL Commerce Catalog Agent] 및 [!DNL Adobe LLM Optimizer])에 의존하기 때문에 사용할 수 없습니다. 이 기능을 활성화하면 Adobe의 HIPAA 지원 서비스에서 다루지 않는 시스템에 PHI가 노출될 수 있습니다.
+- **[카탈로그 및 PDP 보강](../../ai-product-discovery/guide-overview.md)**—이 기능은 HIPAA 준비 경계 외부의 상점 및 카탈로그 신호를 분석하는 비 HIPAA 준비 AI 서비스([!DNL Commerce Catalog Agent] 및 [!DNL Adobe Brand Visibility])에 의존하기 때문에 비활성화됩니다. 이 기능을 활성화하면 Adobe의 HIPAA 지원 서비스에서 다루지 않는 시스템에 PHI가 노출될 수 있습니다.
