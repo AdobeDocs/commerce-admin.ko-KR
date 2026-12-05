@@ -18,7 +18,7 @@ ht-degree: 10%
 - [[!DNL Inventory Management]](https://experienceleague.adobe.com/ko/docs/commerce-admin/inventory/guide-overview)
 - [CCDM을 통한 머천다이징 서비스](https://experienceleague.adobe.com/en/docs/commerce-admin/optimizer/overview)
 - [머천다이징 및 프로모션](https://experienceleague.adobe.com/ko/docs/commerce-admin/marketing/guide-overview)
-- [AI 제품 검색](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)
+- [AI 제품 검색](https://experienceleague.adobe.com/ko/docs/commerce-admin/ai-product-discovery/guide-overview)
 - [컨텐츠 및 디자인](https://experienceleague.adobe.com/ko/docs/commerce-admin/content-design/guide-overview)
 - [[!DNL Page Builder]](https://experienceleague.adobe.com/ko/docs/commerce-admin/page-builder/guide-overview)
 - [고객 관리](https://experienceleague.adobe.com/ko/docs/commerce-admin/customers/guide-overview)
