@@ -2,9 +2,9 @@
 title: AI 제품 검색
 description: '[!DNL Adobe Commerce] 카탈로그 보강 및 PDP 보강이 AI 제품 검색을 위한 정형 제품 데이터와 구매자 중심의 사본의 차이를 해결하는 방법에 대해 알아봅니다.'
 role: Admin, User, Leader
-source-git-commit: f2cf82dad7ec3c86a3b9a0a5635556ac2e77dd05
+source-git-commit: 1289923f2ce126f0b4dd018715258b3afbf9cb1c
 workflow-type: tm+mt
-source-wordcount: '863'
+source-wordcount: '893'
 ht-degree: 0%
 ---
 # AI 제품 검색
@@ -18,6 +18,10 @@ ht-degree: 0%
 - 카탈로그 데이터, 서비스 및 관리자 액세스를 담당하는 관리자 [!DNL Adobe Commerce]명.
 
 ## 제품 발견이 중요한 이유
+
+다음 비디오를 시청하여 제품 발견이 중요한 이유와 Adobe Commerce을 사용하여 AI 에이전트가 제품에 액세스하고, 이해하고, 쇼핑객 의도에 맞게 연결하는 방법을 개선하는 방법을 알아보십시오.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3492328?captions=kor)
 
 구매자는 종종 정확한 제품 이름이나 기술 속성을 검색하기보다는 필요, 사용 또는 선호도를 설명합니다. 이러한 요청을 관련 제품과 일치시키기 위해 AI 상담원은 구조화된 제품 정보와 구매자에게 의미 있는 제품 정보가 필요합니다.
 
