@@ -4,7 +4,7 @@ description: 등록된 고객이 시작한 관리자 액세스 및 다양한 상
 exl-id: b2867ad5-7d48-4e9f-b84e-3cf0a14ec16f
 role: Admin
 feature: Configuration, Security
-badgePaas: label="PaaS만" type="Informative" url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."
+badgePaas: label="PaaS만" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."
 TQID: https://experienceleague.adobe.com/w7DLKLlK4MsGrK9kOw3-dsgEUqsGhszgjiZ7F9Vr0ak
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -38,11 +38,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: b9626700040bdf9de5aa9a987dec28a08243a9e1
 workflow-type: tm+mt
-source-wordcount: 992
+source-wordcount: '992'
 ht-degree: 0%
-
 ---
-
 # CAPTCHA
 
 CAPTCHA는 컴퓨터(또는 &quot;보트&quot;)가 아닌 사람이 사이트와 상호 작용하도록 보장하는 시각적 장치입니다. CAPTCHA는 _컴퓨터와 인간을 구분하기 위한 완전 자동화된 공용 튜링 테스트_&#x200B;의 약어입니다. 관리자 액세스 및 등록된 고객이 시작한 다양한 상점 첫 번째 작업 모두에 사용할 수 있습니다. Adobe Commerce 및 Magento Open Source에서는 이 항목에 설명된 표준 CAPTCHA와 [Google reCAPTCHA](security-google-recaptcha.md)를 지원합니다.
@@ -77,13 +75,13 @@ CAPTCHA는 컴퓨터(또는 &quot;보트&quot;)가 아닌 사람이 사이트와
 
    - CAPTCHA를 사용할 다음 **[!UICONTROL Forms]** 중 하나를 선택하십시오. 여러 양식을 선택하려면 Ctrl 키(PC) 또는 Command 키(Mac)를 누른 채로 선택합니다.
 
-      - `Admin Login`
-      - `Admin Forgot Password`
+     - `Admin Login`
+     - `Admin Forgot Password`
 
    - **[!UICONTROL Displaying Modes]**&#x200B;을(를) 다음 중 하나로 설정합니다.
 
-      - `Always` — CAPTCHA는 항상 관리자에 로그인해야 합니다.
-      - `After number of attempts to login` — 이 옵션은 관리자 로그인 양식에만 적용됩니다. 선택하면 _[!UICONTROL Number of Unsuccessful Attempts to Login]_&#x200B;필드가 나타납니다. 허용할 로그인 시도 횟수를 입력합니다. 값이 0(영)이면 표시 모드를 `Always`(으)로 설정하는 것과 비슷합니다.
+     - `Always` — CAPTCHA는 항상 관리자에 로그인해야 합니다.
+     - `After number of attempts to login` — 이 옵션은 관리자 로그인 양식에만 적용됩니다. 선택하면 _[!UICONTROL Number of Unsuccessful Attempts to Login]_필드가 나타납니다. 허용할 로그인 시도 횟수를 입력합니다. 값이 0(영)이면 표시 모드를 `Always`(으)로 설정하는 것과 비슷합니다.
 
      실패한 로그인 시도 횟수를 추적하기 위해 하나의 이메일 주소와 하나의 IP 주소에서 로그인을 시도한 각 시도가 계산됩니다. 동일한 IP 주소에서 허용되는 최대 로그인 시도 횟수는 1,000회입니다. 이 제한은 CAPTCHA가 활성화된 경우에만 적용됩니다.
 
@@ -121,23 +119,23 @@ CAPTCHA는 컴퓨터(또는 &quot;보트&quot;)가 아닌 사람이 사이트와
 
    - CAPTCHA를 사용할 다음 **[!UICONTROL Forms]** 중 하나를 선택하십시오. 여러 양식을 선택하려면 Ctrl 키(PC) 또는 Command 키(Mac)를 누른 채로 선택합니다.
 
-      - `Applying coupon code`
-      - `Checkout/Placing Order`
-      - `Create user`
-      - `Login`
-      - `Forgot password`
-      - `Contact Us`
-      - `Change password`
-      - `Share Wishlist Form`
-      - `Payflow Pro`([보안 패치](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/troubleshooting/payments/paypal-payflow-pro-active-carding-activity.html) _기술 자료_ 문서 참조)
-      - `Send to Friend Form` ![Magento Open Source](../assets/open-source.svg)(Magento Open Source 전용)
-      - `Add Gift Card Code` ![Adobe Commerce](../assets/adobe-logo.svg)(Adobe Commerce 전용)
-      - `Create company` ![Adobe Commerce B2B](../assets/b2b.svg)(Adobe Commerce B2B에서만 사용 가능)
+     - `Applying coupon code`
+     - `Checkout/Placing Order`
+     - `Create user`
+     - `Login`
+     - `Forgot password`
+     - `Contact Us`
+     - `Change password`
+     - `Share Wishlist Form`
+     - `Payflow Pro`([보안 패치](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/troubleshooting/payments/paypal-payflow-pro-active-carding-activity.html) _기술 자료_ 문서 참조)
+     - `Send to Friend Form` ![Magento Open Source](../assets/open-source.svg)(Magento Open Source 전용)
+     - `Add Gift Card Code` ![Adobe Commerce](../assets/adobe-logo.svg)(Adobe Commerce 전용)
+     - `Create company` ![Adobe Commerce B2B](../assets/b2b.svg)(Adobe Commerce B2B에서만 사용 가능)
 
    - **[!UICONTROL Displaying Mode]**&#x200B;을(를) 다음 중 하나로 설정합니다.
 
-      - `Always` — 선택한 양식에 액세스하려면 항상 CAPTCHA가 필요합니다.
-      - `After number of attempts to login` — CAPTCHA가 나타나기 전에 로그인 시도 횟수를 입력합니다. 값이 0(영)이면 &quot;항상&quot;과 비슷합니다. 선택하면 실패한 로그인 시도 횟수가 표시됩니다. 이 옵션은 암호 분실 양식에는 적용되지 않으며 활성화된 경우 항상 CAPTCHA를 표시합니다.
+     - `Always` — 선택한 양식에 액세스하려면 항상 CAPTCHA가 필요합니다.
+     - `After number of attempts to login` — CAPTCHA가 나타나기 전에 로그인 시도 횟수를 입력합니다. 값이 0(영)이면 &quot;항상&quot;과 비슷합니다. 선택하면 실패한 로그인 시도 횟수가 표시됩니다. 이 옵션은 암호 분실 양식에는 적용되지 않으며 활성화된 경우 항상 CAPTCHA를 표시합니다.
 
    - **[!UICONTROL Number of Unsuccessful Attempts to Login]**&#x200B;에 CAPTCHA가 나타나기 전에 고객이 로그인하지 못한 횟수를 입력하십시오. 0(`0`)으로 설정하면 CAPTCHA가 항상 사용됩니다.
 
