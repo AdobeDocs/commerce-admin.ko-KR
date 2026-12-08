@@ -2,9 +2,9 @@
 title: AI 제품 검색 릴리스 노트
 description: 카탈로그 및 PDP 강화 기능, 수정 사항, 업그레이드 지침, 지원되는 Commerce 버전 및 알려진 문제에 대한 AI 제품 검색 릴리스 정보를 검토하십시오.
 feature: Release Notes
-source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
+source-git-commit: 35b6eb0dd9e986bb61c5399873d7e0582f177b67
 workflow-type: tm+mt
-source-wordcount: '763'
+source-wordcount: '890'
 ht-degree: 0%
 ---
 # AI 제품 검색 릴리스 정보
@@ -14,6 +14,22 @@ ht-degree: 0%
 새 기능 ![개](../assets/new.svg)개
 ![해결된 문제](../assets/fix.svg) 수정 사항 및 개선 사항
 ![알려진 문제](../assets/bug.svg)알려진 문제
+
+## 릴리스 2.1.4 {#release-2-1-4}
+
+*2026년 12월 8일*
+
+[!BADGE 지원됨]{type=Informative tooltip="지원됨"} [!DNL Adobe Commerce] 2.4.9, 2.4.8 및 2.4.7(PHP 8.3 ~ 8.5).
+
+버전 2.1.4에서는 관리자가 스토어 기본 URL이 아닌 다른 호스트 또는 포트에서 제공될 때 Adobe ID에서의 로그인이 수정됩니다.
+
+### 수정 사항 및 향상된 기능 {#fixes-2-1-4}
+
+![해결된 문제&#x200B;](../assets/fix.svg)**사용자 지정 관리자 URL의 Adobe ID 로그인** - 이제 관리자 URL이 저장소의 기본 URL과 다른 호스트 또는 포트를 사용하는 경우 Adobe ID으로 로그인할 수 있습니다. 이전에는 `This page must be opened by the catalog-enrichment component.` 오류로 인해 로그인하지 못했습니다. 구성을 변경할 필요가 없습니다.
+
+>[!IMPORTANT]
+>
+>테마가 카탈로그 강화 확장의 `app.phtml` 템플릿을 재정의하는 경우 확장 템플릿처럼 테마를 업데이트하여 `CommerceServicesConfig::getCommerceBaseUrl()`에 요청을 전달하십시오. 이 변경 사항이 없으면 업그레이드 후 카탈로그 보강 페이지가 로드되지 않습니다.
 
 ## 릴리스 2.1.3 {#release-2-1-3}
 
