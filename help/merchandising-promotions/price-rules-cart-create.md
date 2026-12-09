@@ -37,9 +37,9 @@ topic_v2:
     internal-label: Customer engagement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: ce37b0c2df1f0d1b410cf3487e650d839ce4f8b5
 workflow-type: tm+mt
-source-wordcount: '3608'
+source-wordcount: '3712'
 ht-degree: 0%
 ---
 
@@ -90,6 +90,7 @@ ht-degree: 0%
 
    - ![Magento Open Source](../assets/open-source.svg)(Magento Open Source만 해당) _일정_(![일정 아이콘](../assets/icon-calendar.png))을 사용하여 프로모션의 **[!UICONTROL From]** 및 **[!UICONTROL To]** 날짜 범위를 선택하십시오.
    - ![Adobe Commerce](../assets/adobe-logo.svg)(Adobe Commerce as a Cloud Service만 해당) _캘린더_(![캘린더 아이콘](../assets/icon-calendar.png))을(를) 사용하여 프로모션의 **[!UICONTROL From]** 및 **[!UICONTROL To]** 날짜 및 시간 범위를 선택하십시오.
+   - ![Adobe Commerce](../assets/adobe-logo.svg)(Adobe Commerce as a Cloud Service만 해당) 각 [사용자 지정 쿠폰 코드](price-rules-cart-coupon.md#method-3-custom-coupon-codes)에 자체 만료 날짜를 지정하려면 **[!UICONTROL Use individual coupon expiration dates]**&#x200B;을(를) `Yes`(으)로 설정하십시오. 이 옵션은 **[!UICONTROL Coupon]**&#x200B;이(가) `Specific Coupon`(으)로 설정되어 있고 **[!UICONTROL Use Auto Generation]**&#x200B;이(가) 꺼져 있는 경우에 사용할 수 있습니다. 각 쿠폰은 자체 만료일 또는 규칙의 **[!UICONTROL To]** 날짜 중 먼저 도래하는 날짜에 작동을 중지합니다.
 
 1. 동시에 활성화된 다른 가격 규칙의 작업 설정과 관련하여 이 가격 규칙의 **[!UICONTROL Priority]**&#x200B;을(를) 정의할 숫자를 입력하십시오.
 
@@ -379,6 +380,7 @@ Real-Time CDP [대상자](../customers/audience-activation.md)를 기반으로 �
 | [!UICONTROL Coupon] | (필수) 쿠폰이 규칙과 연결되어 있는지 여부를 나타냅니다. 옵션: <br/>**[!UICONTROL No Coupon]**- 규칙과 연결된 쿠폰이 없습니다.<br/>**[!UICONTROL Specific Coupon]** - 특정 쿠폰이 규칙과 연결되어 있습니다. <br/>**[!UICONTROL Coupon Code]**- 메시지가 표시되면 고객이 입력해야 하는 쿠폰 코드를 입력하여 프로모션을 활용합니다.<br/>**[!UICONTROL Use Auto Generation]** - 프로모션과 함께 사용할 수 있는 여러 쿠폰 코드를 자동으로 생성하려면 확인란을 선택하십시오. <br/>**[!UICONTROL Auto]**- 생성할 쿠폰 코드의 형식을 정의하는 _[!UICONTROL Manage Coupon Codes]_&#x200B;섹션을 표시합니다. |
 | [!UICONTROL Uses per Coupon] | 쿠폰 코드를 사용할 수 있는 횟수를 결정합니다. 제한이 없는 경우 필드를 비워 둡니다. |
 | [!UICONTROL Uses per Customer] | 선택한 고객 그룹에 속하는 등록된 동일한 고객이 장바구니 가격 규칙을 사용할 수 있는 횟수를 결정합니다. NOT LOGGED IN 고객 그룹의 멤버인 게스트 쇼핑객이나 계정에 로그인하지 않고 쇼핑하는 고객에게는 적용되지 않습니다. 제한을 두지 않으려면 비워 둡니다. |
+| [!UICONTROL Use individual coupon expiration dates] | (Adobe Commerce as a Cloud Service만 해당) **[!UICONTROL Coupon]**&#x200B;이(가) `Specific Coupon`(으)로 설정되어 있고 **[!UICONTROL Use Auto Generation]**&#x200B;이(가) 꺼져 있을 때 사용할 수 있습니다. `Yes`(으)로 설정된 경우 각 사용자 지정 쿠폰 코드는 자체 만료 날짜 또는 규칙의 **[!UICONTROL To]** 날짜 중 먼저 도래하는 날짜에 작동을 중지합니다. `No`(기본값)로 설정하면 쿠폰 만료 날짜가 저장되지만 적용되지 않습니다. [사용자 지정 쿠폰 코드](price-rules-cart-coupon.md#method-3-custom-coupon-codes)를 참조하세요. |
 | [!UICONTROL Priority] | 다른 규칙과 관련한 이 규칙의 우선 순위를 나타내는 숫자입니다. 높은 우선 순위에서 낮은 우선 순위는 `0,1,2,3...`입니다. |
 | [!UICONTROL Public in RSS Feed] | 스토어의 공개 RSS 피드에 프로모션이 포함되어 있는지 여부를 결정합니다. 옵션: `Yes` / `No` |
 | [!UICONTROL From] | ![Magento Open Source](../assets/open-source.svg)(Magento Open Source 전용) 쿠폰을 사용할 수 있는 첫 번째 날짜입니다.<br><br>![Adobe Commerce](../assets/adobe-logo.svg) ([!DNL Adobe Commerce as a Cloud Service]만 해당) 쿠폰을 사용할 수 있는 날짜와 시간입니다. |

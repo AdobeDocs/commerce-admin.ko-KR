@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Customer engagement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: fe1b5eaa3b540d86c6657616eaa7d16accb9116e
 workflow-type: tm+mt
-source-wordcount: '2339'
+source-wordcount: '2736'
 ht-degree: 0%
 ---
 # 쿠폰 코드
@@ -223,11 +223,17 @@ Commerce 2.4.7부터 쇼핑객은 장바구니에 여러 쿠폰을 적용할 수
 
 1. _관리자_ 사이드바에서 **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**(으)로 이동한 다음 사용자 지정 쿠폰 코드를 추가할 규칙을 선택합니다.
 
-1. **[!UICONTROL Manage Coupon Codes]** 섹션을 확장하고 **[!UICONTROL Add Coupon Code]**&#x200B;을(를) 클릭합니다.
+1. **[!UICONTROL Manage Coupon Codes]** 섹션을 확장하고 **[!UICONTROL Add Custom Coupon]**&#x200B;을(를) 클릭합니다.
+
+   그리드에는 스토어의 시간대에 각 쿠폰의 만료 날짜를 표시하는 **[!UICONTROL Expiration]** 열이 포함되어 있습니다. 이 열을 기준으로 그리드를 필터링하고 정렬할 수 있습니다.
 
    ![사용자 지정 쿠폰 코드](./assets/custom-coupon-codes.png){width="600" zoomable="yes"}
 
-1. **[!UICONTROL Add Custom Coupon]** 대화 상자에서 장바구니 가격 규칙에 사용할 쿠폰 코드를 입력하고 **[!UICONTROL Save]**&#x200B;을(를) 클릭합니다.
+1. **[!UICONTROL Add Custom Coupon]** 대화 상자에서 장바구니 가격 규칙에 사용할 쿠폰 코드를 입력합니다.
+
+1. (선택 사항) **[!UICONTROL Use individual coupon expiration dates]**&#x200B;이(가) 규칙에 대해 활성화되어 있으면 _달력_(![달력 아이콘](../assets/icon-calendar.png))을 사용하여 쿠폰에 사용할 **[!UICONTROL Expiration Date]**&#x200B;을(를) 선택하십시오. 날짜 및 시간은 스토어의 시간대로 표시됩니다. 자체 만료 일자 없이 쿠폰에 대한 필드를 비워 둡니다.
+
+1. **[!UICONTROL Save]**&#x200B;을(를) 클릭합니다.
 
    ![쿠폰 코드 추가](./assets/add-custom-coupon.png){width="600" zoomable="yes"}
 
@@ -235,7 +241,7 @@ Commerce 2.4.7부터 쇼핑객은 장바구니에 여러 쿠폰을 적용할 수
 
 사용자 지정 쿠폰 코드를 삭제하려면 그리드에서 삭제할 코드를 선택한 다음 **[!UICONTROL Actions]** 선택기에서 **[!UICONTROL Delete]**&#x200B;을(를) 선택하십시오.
 
-사용자 지정 쿠폰 코드를 편집하거나 사용 세부 정보를 보려면 **[!UICONTROL Actions]** 열에서 **[!UICONTROL Edit]**&#x200B;을(를) 클릭하십시오.
+사용자 지정 쿠폰 코드를 편집하거나 만료 날짜를 변경하거나 사용 세부 정보를 보려면 **[!UICONTROL Actions]** 열에서 **[!UICONTROL Edit]**&#x200B;을(를) 클릭하십시오.
 
 <InlineAlert variant="info" slots="text"/>
 
@@ -243,9 +249,26 @@ Commerce 2.4.7부터 쇼핑객은 장바구니에 여러 쿠폰을 적용할 수
 
 ![쿠폰 코드 편집](./assets/edit-coupon-code.png){width="600" zoomable="yes"}
 
+쿠폰 코드를 내보낼 때 파일에 각 쿠폰의 만료 날짜가 UTC로 표시된 `Expiration (UTC)` 열이 포함되어 있습니다.
+
+#### 쿠폰 만료일
+
+기본적으로 장바구니 가격 규칙의 모든 쿠폰 코드는 규칙의 **[!UICONTROL To]** 날짜에 만료됩니다. 개별 사용자 지정 쿠폰 코드를 다른 시간에 종료하려면(예: 소셜 미디어 코드보다 먼저 종료되는 이메일 캠페인 코드) [규칙 설정](price-rules-cart-create.md#step-1-add-a-rule)에서 **[!UICONTROL Use individual coupon expiration dates]**&#x200B;을(를) 켭니다. 이 옵션은 **[!UICONTROL Coupon]**&#x200B;이(가) `Specific Coupon`(으)로 설정되어 있고 **[!UICONTROL Use Auto Generation]**&#x200B;이(가) 꺼져 있는 규칙에 사용할 수 있습니다.
+
+![개별 쿠폰 만료 날짜 사용](./assets/price-rule-cart-coupon-settings-ee.png){width="600" zoomable="yes"}
+
+옵션을 켜면 다음 작업을 수행합니다.
+
+- 각 사용자 지정 쿠폰 코드는 자체 만료 날짜 또는 규칙의 **[!UICONTROL To]** 날짜 중 먼저 도래하는 날짜에 작동을 중지합니다. 규칙의 **[!UICONTROL To]** 날짜 이후의 만료 날짜는 영향을 주지 않습니다.
+- 만료 날짜가 없는 쿠폰 코드는 규칙의 **[!UICONTROL From]** 및 **[!UICONTROL To]** 날짜를 따릅니다.
+- 과거의 만료 날짜는 저장할 수 없습니다.
+- 규칙의 주 쿠폰 코드는 자체 만료 날짜가 없습니다.
+
+이 옵션을 비활성화하면 쿠폰 만료 날짜가 저장되지만 적용되지 않으며 모든 쿠폰 코드가 규칙 날짜를 따릅니다.
+
 #### 사용자 지정 쿠폰 코드 일괄 가져오기
 
-사전 정의된 쿠폰 코드 목록이 있는 경우 각 코드를 개별적으로 추가하는 대신 CSV 파일의 장바구니 가격 규칙에 첨부할 수 있습니다. CSV 파일은 쿠폰 코드가 있는 단일 열로 구성되어야 합니다.
+사전 정의된 쿠폰 코드 목록이 있는 경우 각 코드를 개별적으로 추가하는 대신 CSV 파일의 장바구니 가격 규칙에 첨부할 수 있습니다. CSV 파일은 쿠폰 코드가 있는 단일 열로 구성하거나 각 코드에 대한 선택적 만료 날짜를 포함할 수 있습니다.
 
 1. _관리자_ 사이드바에서 **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**(으)로 이동한 다음 사용자 지정 쿠폰 코드를 가져올 규칙을 선택하십시오.
 
@@ -267,6 +290,30 @@ Commerce 2.4.7부터 쇼핑객은 장바구니에 여러 쿠폰을 적용할 수
    | 코드 복제 | 동일한 파일 내에서는 허용되지 않음 |
 
    {style="table-layout:auto"}
+
+   만료 날짜를 설정하려면 `code` 열과 `expiration_date` 열이 있는 머리글 행을 추가하십시오. 열이 두 개 이상인 파일에는 머리글 행이 포함되어야 합니다. 다른 열은 무시됩니다.
+
+   | 열 | 설명 |
+   |--------|-------------|
+   | `code` | 필수 여부. 쿠폰 코드. |
+   | `expiration_date` | 선택 사항입니다. `YYYY-MM-DD` 또는 `YYYY-MM-DD HH:MM:SS` 형식의 만료 날짜(UTC)입니다. 시간이 없는 날짜가 그 날이 끝날 때 만료됩니다(`23:59:59` UTC). 자체 만료 날짜가 없는 쿠폰에 대한 값을 비워 둡니다. |
+
+   {style="table-layout:auto"}
+
+   예:
+
+   ```csv
+   code,expiration_date
+   NEWSLETTER10,2027-04-15
+   INFLUENCER10,2027-04-30 18:00:00
+   VIP10,
+   ```
+
+   >[!NOTE]
+   >
+   >규칙에 대해 **[!UICONTROL Use individual coupon expiration dates]**&#x200B;을(를) 사용하도록 설정한 경우에만 만료 날짜가 적용됩니다. 이 옵션을 비활성화하면 날짜를 가져오지만 강제 적용되지 않으며 가져오기 결과에 알림이 표시됩니다.
+   >
+   >날짜가 과거인 행은 가져오지 않으며 유효하지 않은 것으로 보고됩니다. 잘못된 날짜 형식의 행도 가져오지 않습니다. 이미 존재하는 코드는 건너뛰고 만료 날짜는 업데이트되지 않습니다.
 
    파일을 선택하면 대화 상자에 가져올 준비가 된 코드 수와 파일의 첫 번째 코드 샘플을 표시하는 **[!UICONTROL Preview]**&#x200B;이(가) 표시됩니다.
 
