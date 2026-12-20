@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 99c63c81b0c8211bb765e4da970f71fc31df7713
 workflow-type: tm+mt
-source-wordcount: '1203'
+source-wordcount: '1285'
 ht-degree: 0%
 ---
 # 보안 검사
@@ -50,7 +50,7 @@ Adobe Commerce 및 Magento Open Source 사이트에서 보안 위험 및 맬웨�
 - 사이트의 진행 상황을 추적 및 모니터링하는 기간별 보안 보고서에 액세스합니다.
 - 모든 권장 작업과 함께 성공 및 실패한 검사를 표시하는 검사 보고서에 액세스합니다.
 
-보안 검색 도구는 [Commerce/Magento 계정](../getting-started/commerce-account-create.md)의 대시보드에서 무료로 사용할 수 있습니다. 자세한 내용은 _Commerce on Cloud Infrastructure Guide_&#x200B;에서 [보안 검색 도구 설정](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/launch/overview#set-up-the-security-scan-tool)을 참조하십시오.
+보안 검색 도구는 [Commerce/Magento 계정](../getting-started/commerce-account-create.md)의 대시보드에서 무료로 사용할 수 있습니다. 자세한 내용은 _Commerce on Cloud Infrastructure Guide_&#x200B;에서 [보안 검색 도구 설정](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/launch/overview#set-up-the-security-scan-tool)을 참조하십시오.
 
 ![보안 검사 도구](./assets/magento-security-scan.png){width="600" zoomable="yes"}
 
@@ -72,7 +72,7 @@ Adobe Commerce 또는 Magento Open Source 사이트에 대한 보안 검색 도�
    1. **[!UICONTROL Terms and Conditions]**&#x200B;을(를) 읽습니다.
    1. 계속하려면 **[!UICONTROL Agree]**&#x200B;을(를) 클릭하십시오.
 
-3. _[!UICONTROL Monitored Websites]_&#x200B;페이지에서&#x200B;**[!UICONTROL +Add Site]**&#x200B;을(를) 클릭합니다.
+3. _[!UICONTROL Monitored Websites]_페이지에서&#x200B;**[!UICONTROL +Add Site]**을(를) 클릭합니다.
 
    여러 사이트가 있고 도메인이 다른 경우 각 도메인에 대해 별도의 검사를 구성합니다.
 
@@ -103,7 +103,7 @@ Adobe Commerce 또는 Magento Open Source 사이트에 대한 보안 검색 도�
 
    1. 완료되면 **[!UICONTROL Save Configuration]**&#x200B;을(를) 클릭합니다.
 
-1. Commerce 계정의 _[!UICONTROL Security Scan]_&#x200B;페이지로 돌아가서&#x200B;**[!UICONTROL Verify Confirmation Code]**&#x200B;을(를) 클릭하여 도메인의 소유권을 설정합니다.
+1. Commerce 계정의 _[!UICONTROL Security Scan]_페이지로 돌아가서&#x200B;**[!UICONTROL Verify Confirmation Code]**을(를) 클릭하여 도메인의 소유권을 설정합니다.
 
 >[!TAB PWA 상점]
 
@@ -145,7 +145,7 @@ Adobe Commerce 또는 Magento Open Source 사이트에 대한 보안 검색 도�
 
       빌드 프로세스가 완료되면 변경 사항이 PWA 저장소에 배포됩니다.
 
-1. Commerce 계정의 _[!UICONTROL Security Scan]_&#x200B;페이지로 돌아가서&#x200B;**[!UICONTROL Verify Confirmation Code]**&#x200B;을(를) 클릭하여 도메인의 소유권을 설정합니다.
+1. Commerce 계정의 _[!UICONTROL Security Scan]_페이지로 돌아가서&#x200B;**[!UICONTROL Verify Confirmation Code]**을(를) 클릭하여 도메인의 소유권을 설정합니다.
 
 >[!TAB AEM 상점]
 
@@ -178,7 +178,7 @@ Adobe Commerce 또는 Magento Open Source 사이트에 대한 보안 검색 도�
 
    빌드 프로세스가 완료되면 변경 사항이 AEM 스토어 전면에 배포됩니다.
 
-1. Commerce 계정의 _[!UICONTROL Security Scan]_&#x200B;페이지로 돌아가서&#x200B;**[!UICONTROL Verify Confirmation Code]**&#x200B;을(를) 클릭하여 도메인의 소유권을 설정합니다.
+1. Commerce 계정의 _[!UICONTROL Security Scan]_페이지로 돌아가서&#x200B;**[!UICONTROL Verify Confirmation Code]**을(를) 클릭하여 도메인의 소유권을 설정합니다.
 
 >[!ENDTABS]
 
@@ -204,7 +204,11 @@ Adobe Commerce 또는 Magento Open Source 사이트에 대한 보안 검색 도�
 
 1. 완료된 검사 및 보안 업데이트에 대한 알림을 받을 **[!UICONTROL Email Address]**&#x200B;을(를) 입력하십시오.
 
-   ![전자 메일 주소](./assets/scan-notification-email.png){width="400" zoomable="yes"}
+>
+>
+>사이트 검색을 설정하는 계정만 [보안 검색 대시보드](https://account.magento.com/scanner/websites/grid/)에서 해당 보고서를 볼 수 있습니다. 다른 사용자는 보고서를 온라인으로 보기 위해 자체 검사를 설정할 수 있습니다. 전자 메일로 검사 보고서를 공유하려면 자동 검사를 구성할 때 **[!UICONTROL Receive report notifications and security updates at]** 필드에 수신자를 지정하십시오.
+
+    ![전자 메일 주소](./assets/scan-notification-email.png){width=&quot;400&quot; zoomable=&quot;yes&quot;}
 
 1. 완료되면 **[!UICONTROL Submit]**&#x200B;을(를) 클릭합니다.
 
@@ -237,7 +241,7 @@ Adobe Commerce 또는 Magento Open Source 사이트에 대한 보안 검색 도�
 
 긍정 오류(false positive)로 식별한 스캔 실패를 관리하려면 다음 단계를 수행하십시오.
 
-1. _[!UICONTROL Monitored Websites]_&#x200B;페이지에서 관리할 사이트의&#x200B;**[!UICONTROL View Report]**&#x200B;을(를) 클릭합니다.
+1. _[!UICONTROL Monitored Websites]_페이지에서 관리할 사이트의&#x200B;**[!UICONTROL View Report]**을(를) 클릭합니다.
 
 1. 보고서 보기에서 긍정 오류(false positive)로 표시할 실패한 검사를 찾습니다.
 
@@ -247,13 +251,13 @@ Adobe Commerce 또는 Magento Open Source 사이트에 대한 보안 검색 도�
 
 1. 선택 내용을 저장하려면 **[!UICONTROL Apply Changes]**&#x200B;을(를) 클릭합니다.
 
-무시된 검사 오류가 _[!UICONTROL Ignored Results]_&#x200B;섹션으로 이동하며 위험 점수에서 제외됩니다.
+무시된 검사 오류가 _[!UICONTROL Ignored Results]_섹션으로 이동하며 위험 점수에서 제외됩니다.
 
 ### 스캔 실패 무시 중지
 
 이전에 무시한 스캔 실패를 활성 모니터링으로 복원해야 하는 경우 다음 단계를 수행합니다.
 
-1. 보고서 보기에서 _[!UICONTROL Ignored Results]_&#x200B;섹션으로 스크롤합니다.
+1. 보고서 보기에서 _[!UICONTROL Ignored Results]_섹션으로 스크롤합니다.
 
 1. 복원할 스캔 실패에 대해 **[!UICONTROL Stop Ignoring]**&#x200B;을(를) 클릭합니다.
 
@@ -261,7 +265,7 @@ Adobe Commerce 또는 Magento Open Source 사이트에 대한 보안 검색 도�
 
 1. 선택 내용을 저장하려면 **[!UICONTROL Apply Changes]**&#x200B;을(를) 클릭합니다.
 
-검사 오류가 _[!UICONTROL Failed Scans]_&#x200B;섹션으로 다시 이동하며 위험 점수에 포함됩니다.
+검사 오류가 _[!UICONTROL Failed Scans]_섹션으로 다시 이동하며 위험 점수에 포함됩니다.
 
 ### 무시된 스캔 실패 보기
 
