@@ -36,9 +36,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '597'
+source-wordcount: '598'
 ht-degree: 0%
 ---
 # 공유 카탈로그 개요
@@ -91,6 +91,6 @@ _관리자_ 사이드바에서 **[!UICONTROL Catalog]** > **[!UICONTROL Shared C
 | [!UICONTROL Customer Tax Class] | 해당 고객 그룹에 지정된 세금 분류. 이 열은 기본 그리드에 나타나지 않지만 열 레이아웃을 변경하여 추가할 수 있습니다. |
 | [!UICONTROL Created At] | 공유 카탈로그가 생성된 날짜와 시간입니다. |
 | [!UICONTROL Created By] | 공유 카탈로그를 만든 스토어 관리자의 이름과 성입니다. |
-| [!UICONTROL Action] | 선택한 카탈로그에 적용되는 작업을 나열합니다. 옵션: `Set Pricing and Structure` / `Assign Companies` / `General Settings` / `Delete` |
+| [!UICONTROL Action] | 선택한 카탈로그에 적용할 수 있는 작업을 나열합니다. 옵션: `Set Pricing and Structure` / `Assign Companies` / `General Settings` / `Delete` |
 
 {style="table-layout:auto"}

@@ -36,7 +36,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '1322'
 ht-degree: 0%
@@ -80,7 +80,7 @@ Adobe Commerce B2B 확장 `magento/extension-b2b`은(는) 지원되는 모든 Ad
 
 >[!ENDSHADEBOX]
 
-Composer를 사용하여 B2B 확장(`magento/b2b-extension`)을 설치합니다. 확장은 Adobe Commerce 인스턴스에 대한 B2B 기능을 활성화하는 모듈 컬렉션을 포함하는 작성기 메타패키지입니다. 포함된 모듈 목록은 [B2B 패키지](packages.md)를 참조하십시오.
+Composer를 사용하여 B2B 확장(`magento/extension-b2b`)을 설치합니다. 확장은 Adobe Commerce 인스턴스에 대한 B2B 기능을 활성화하는 모듈 컬렉션을 포함하는 작성기 메타패키지입니다. 포함된 모듈 목록은 [B2B 패키지](packages.md)를 참조하십시오.
 
 >[!BEGINTABS]
 
@@ -218,7 +218,7 @@ B2B 기능에 대해 [메시지 소비자를 시작](#start-message-consumers)�
 
 - `--batch-size <value>`— 소비자가 사용하는 시스템 리소스(CPU, 메모리)를 제한할 수 있습니다. 더 작은 배치를 사용하면 리소스 사용량이 감소하므로 처리 속도가 느려집니다.  지정하면 큐의 메시지가 각각 `<value>`개씩 일괄적으로 사용됩니다. 이 옵션은 일괄 처리 소비자에만 적용할 수 있습니다. `--batch-size`이(가) 정의되지 않은 경우 일괄 처리 소비자는 큐에서 사용 가능한 모든 메시지를 수신합니다.
 
-추가 구성 옵션에 대한 자세한 내용은 [특정 구성](https://experienceleague.adobe.com//en/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues?lang=ko#specific-configuration)을 참조하십시오.
+추가 구성 옵션에 대한 자세한 내용은 [특정 구성](https://experienceleague.adobe.com/ko/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues#specific-configuration)을 참조하십시오.
 
 ### 메시지 소비자 시작
 

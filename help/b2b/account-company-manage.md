@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7f68c3aa26f7be14a6a247ba8f7c8c032421b46
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '2804'
 ht-degree: 0%
@@ -85,7 +85,7 @@ _[!UICONTROL Companies]_&#x200B;페이지에는 상태와 관계없이 모든 �
 
   ![선택한 회사에 적용할 작업 선택](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
 
-- 그리드 위의 [!UICONTROL Actions]** 컨트롤에서 사용할 수 있는 옵션을 사용하여 선택한 회사 계정 그룹을 보거나 변경합니다.
+- 그리드 위의 [!UICONTROL Actions] 컨트롤에서 사용할 수 있는 옵션을 사용하여 선택한 회사 계정 그룹을 보거나 변경합니다.
 
   ![선택한 회사에 적용할 작업 선택](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
 

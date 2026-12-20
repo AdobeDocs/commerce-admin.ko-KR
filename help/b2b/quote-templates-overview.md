@@ -42,9 +42,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '1285'
+source-wordcount: '1241'
 ht-degree: 0%
 ---
 # 견적 템플릿 사용 사례 및 워크플로
@@ -84,9 +84,7 @@ Quote Template 기능을 통해 구매자와 판매자는 재사용 및 사용�
 
   ![판매자가 관리자의 견적 그리드에서 구매자 견적을 시작하는 중](./assets/quote-template-create-from-grid.png){width="700" zoomable="yes"}
 
-  판매자가 견적 템플릿을 만들 때 만료 날짜([!UICONTROL Valid until] 날짜 필드)는 기본적으로 180일로 설정됩니다. 구매자가 템플리트를 생성한 경우, 만기 일자는 공백입니다.  구매자는 검토를 위해 템플릿을 다시 구매자에게 보내기 전에 만료 날짜를 설정해야 합니다.
-
-  판매자가 견적 템플릿을 만들 때 만료 날짜(*[!UICONTROL Valid until]* 날짜 필드)는 기본적으로 180일로 설정됩니다. 구매자가 템플리트를 생성한 경우, 만기 일자는 공백입니다.  구매자는 검토를 위해 템플릿을 다시 구매자에게 보내기 전에 만료 날짜를 설정해야 합니다.
+  판매자가 견적 템플릿을 만들 때 만료 날짜(*[!UICONTROL Valid until]* 날짜 필드)는 기본적으로 180일로 설정됩니다. 구매자가 템플리트를 생성한 경우, 만기 일자는 공백입니다. 구매자는 검토를 위해 템플릿을 판매자에게 다시 보내기 전에 만료일을 설정해야 합니다.
 
 **2단계: 견적 검토 및 협상(검토)**
 

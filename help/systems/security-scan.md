@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 99c63c81b0c8211bb765e4da970f71fc31df7713
 workflow-type: tm+mt
-source-wordcount: '1203'
+source-wordcount: '1285'
 ht-degree: 0%
 ---
 # 보안 검사
@@ -204,7 +204,11 @@ Adobe Commerce 또는 Magento Open Source 사이트에 대한 보안 검색 도�
 
 1. 완료된 검사 및 보안 업데이트에 대한 알림을 받을 **[!UICONTROL Email Address]**&#x200B;을(를) 입력하십시오.
 
-   ![전자 메일 주소](./assets/scan-notification-email.png){width="400" zoomable="yes"}
+>
+>
+>사이트 검색을 설정하는 계정만 [보안 검색 대시보드](https://account.magento.com/scanner/websites/grid/)에서 해당 보고서를 볼 수 있습니다. 다른 사용자는 보고서를 온라인으로 보기 위해 자체 검사를 설정할 수 있습니다. 전자 메일로 검사 보고서를 공유하려면 자동 검사를 구성할 때 **[!UICONTROL Receive report notifications and security updates at]** 필드에 수신자를 지정하십시오.
+
+    ![전자 메일 주소](./assets/scan-notification-email.png){width=&quot;400&quot; zoomable=&quot;yes&quot;}
 
 1. 완료되면 **[!UICONTROL Submit]**&#x200B;을(를) 클릭합니다.
 
