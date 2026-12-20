@@ -29,7 +29,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '676'
 ht-degree: 3%
@@ -79,7 +79,7 @@ ht-degree: 3%
 
 1. **[!UICONTROL Company Status Change]** 섹션을 완료합니다.
 
-   - 회사 상태가 변경되면 알림을 받을 [스토어 연락처](../getting-started/store-details.md#store-email-addresses)(으)로 **[!UICONTROL Company Status Change for Email Recipient]**&#x200B;을(를) 설정합니다.
+   - 회사 상태가 변경되면 알림을 받을 [스토어 연락처](../getting-started/store-details.md#store-email-addresses)(으)로 **[!UICONTROL Company Status Change Email Recipient]**&#x200B;을(를) 설정합니다.
 
    - **[!UICONTROL Send Company Status Change Email Copy To]** 필드에 상태 변경 알림의 복사본을 받을 각 사용자의 전자 메일 주소를 입력합니다. 이메일 주소가 여러 개인 경우 쉼표로 구분합니다.
 

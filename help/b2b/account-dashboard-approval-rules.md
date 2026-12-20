@@ -31,9 +31,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '658'
+source-wordcount: '656'
 ht-degree: 0%
 ---
 # 구매 주문 승인 규칙
@@ -71,7 +71,7 @@ ht-degree: 0%
 
 1. 필요한 경우 규칙을 **[!UICONTROL Enabled]**&#x200B;에서 **[!UICONTROL Disabled]**(으)로 변경합니다.
 
-   규칙은 기본값으로 활성화되어 있지만 고객은 비활성화된 설정을 사용하여 규칙을 만든 다음 시행할 준비가 되면 나중에 활성화할 수 있습니다.
+   이 규칙은 기본적으로 활성화되어 있지만 고객은 비활성화된 설정을 사용하여 규칙을 만든 다음 시행할 준비가 되면 나중에 활성화할 수 있습니다.
 
 1. **[!UICONTROL Rule name]**&#x200B;에 대해 `Orders less than $100`과(와) 같이 규칙에 대해 짧지만 설명적인 이름을 입력합니다.
 
@@ -175,4 +175,4 @@ ht-degree: 0%
 
 이 비디오를 통해 구매 주문 승인에 대해 알아보십시오.
 
->[!VIDEO](https://video.tv.adobe.com/v/3410768?captions=kor&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/344450?quality=12&learn=on)
