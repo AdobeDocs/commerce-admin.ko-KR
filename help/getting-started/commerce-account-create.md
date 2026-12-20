@@ -35,9 +35,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 456a5854b8cd7af3f29c1b2458f4d965ae44fa32
+source-git-commit: 72e6f71abd46b4e89323275783659c03e9d69c49
 workflow-type: tm+mt
-source-wordcount: '1779'
+source-wordcount: '1931'
 ht-degree: 0%
 ---
 # [!DNL Commerce] 계정 만들기 및 액세스
@@ -80,8 +80,7 @@ ht-degree: 0%
 >
 >Adobe ID을 사용하여 [!DNL Commerce] 계정을 만들고 액세스하십시오.
 >
->- [!DNL Commerce] 계정이 없는 경우 등록 프로세스 중에 계정을 만들 수 있습니다.
->- 이미 [!DNL Commerce] 계정이 있지만 Adobe ID이 없는 경우 [계정에 로그인 [!DNL Commerce] 계정](#sign-in-to-your-commerce-account)을 참조하세요.
+>새 라이선스 소유자 또는 2022년 8월 이후 로그인하지 않은 기존 계정 소유자인 경우 MAGE ID와 동일한 이메일 주소를 사용하여 Adobe ID을 만들거나 로그인해야 합니다. [공유 액세스](#providing-shared-access-to-your-commerce-account)를 부여하거나 [!DNL Commerce] 서비스 API 키를 생성하려면 먼저 Adobe ID을 MAGE ID에 연결해야 합니다. [계정에 로그인 [!DNL Commerce] 계정](#sign-in-to-your-commerce-account)을 참조하세요.
 
 1. [[!DNL Commerce] 계정 로그인 페이지](https://account.magento.com/customer/account/login/)&#x200B;(으)로 이동합니다.
 
@@ -111,7 +110,9 @@ ht-degree: 0%
 
 ## [!DNL Commerce] 계정에 로그인 {#sign-in-to-your-commerce-account}
 
-[!DNL Commerce] 계정에 액세스하려면 Adobe ID이 필요합니다. 2022년 8월 이후 로그인하지 않은 이전 MAGE ID 계정이 있는 사용자는 로그인 프로세스 동안 동일한 이메일 주소를 사용하여 Adobe ID을 만들어야 합니다.
+[!DNL Commerce] 계정에 액세스하려면 Adobe ID이 필요합니다. 다음 그룹 중 하나에 해당되는 경우 MAGEID와 동일한 이메일 주소를 사용하여 Adobe ID을 연결해야 합니다.
+- **새 라이선스 소유자**: Commerce 라이선스가 최근에 MAGEID로 프로비저닝되었으며 아직 Adobe ID에 연결하지 않았습니다.
+- **기존 계정 보유자**: 이전 MAGEID 계정이 있으며 2022년 8월 이후 로그인하지 않았습니다.
 
 1. [[!DNL Commerce] 계정 로그인 페이지](https://account.magento.com/customer/account/login/)&#x200B;(으)로 이동합니다.
 
@@ -160,6 +161,7 @@ Magento 계정이라고도 하는 클래식 [!DNL Commerce] 계정은 MAGE ID와
 | 이전 MAGE ID를 가진 이전 [!DNL Commerce] 고객 | 기존 MAGE ID는 있지만 Adobe ID은 없음 | 기존 MAGE ID와 동일한 이메일을 사용하여 <https://account.adobe.com>에서 Adobe ID 만들기 | **[!UICONTROL Sign in with Adobe ID]**&#x200B;을(를) 사용하여 [[!DNL Commerce] 계정 로그인 페이지](https://account.magento.com/customer/account/login)에 로그인 | 기존 MAGE ID가 새 Adobe ID에 연결됨 |
 | 새 소유자 또는 이메일 주소로 계정 전송 | 올바른 경로는 현재 소유자 및 새 소유자에게 이미 Adobe ID 및 MAGE ID가 있는지 여부에 따라 다릅니다 | [Adobe Commerce 계정 전송](commerce-account-transfer.md)에서 전송 유형을 식별합니다. 일부 전송 경로는 임시 이메일 주소를 사용합니다. | Adobe ID 이메일 변경이 완료되면 새 소유자가 지원 요청을 제출하여 지원에서 계정 레코드를 업데이트할 수 있습니다. | 새 소유자에게 [!DNL Commerce] 계정이 있습니다. 클라우드 프로젝트 소유권은 변경되지 않습니다. |
 | 클라우드 프로젝트 로그인만 사용(accounts.magento.cloud) | 클라우드 프로젝트에 액세스할 수 있지만 클래식 [!DNL Commerce] 계정은 액세스할 수 없습니다. | 클라우드 프로젝트용 Adobe ID을 계속 사용 | 마켓플레이스/라이선스가 필요한 경우 동일한 Adobe ID을 사용하여 [[!DNL Commerce] 계정 로그인 페이지](https://account.magento.com/customer/account/login)에도 로그인하십시오. | 클래식 [!DNL Commerce] 계정 및 MAGE ID가 만들어지고 Adobe ID에 연결됩니다. 클라우드 프로젝트 액세스는 별도로 유지됩니다. Accounts.magento.cloud 및 Magento.com 로그인을 연결하려면 [Magento.com 연결 및 accounts.magento.cloud 계정 로그인](https://experienceleague.adobe.com/ko/docs/commerce-knowledge-base/kb/faq/linking-magento-com-and-accounts-magento-cloud-account-logins)을 참조하십시오. |
+| 새로 프로비저닝된 MAGEID가 있는 새 라이선스 소유자 | 전자 메일 주소에 대한 새 [!DNL Commerce] 라이선스 및 MAGEID가 만들어졌지만 아직 Adobe ID에 로그인하거나 연결하지 않았습니다. | **[!UICONTROL Sign in with Adobe ID]**&#x200B;을(를) 사용하여 [Commerce 계정 로그인 페이지](https://account.magento.com)에 로그인합니다. | 라이선스의 이메일 주소와 일치하는 이메일 주소를 입력하거나 동일한 이메일 주소를 사용하여 account.adobe.com에서 새 Adobe ID을 만듭니다. | Adobe ID이 새로 제공된 MAGEID에 연결되어 [!DNL Commerce] 계정 권한을 잠금 해제하고 공유 액세스 권한을 부여할 수 있습니다. |
 
 [!DNL Commerce] 권한이 필요한데 MAGE ID가 없는 경우 해당 권한과 연결된 전자 메일 주소를 사용하는 Adobe ID으로 [[!DNL Commerce] account](https://account.magento.com/customer/account/login)에 로그인하십시오. MAGE ID 또는 권한이 여전히 표시되지 않으면 지원 센터 또는 계정 소유자에게 문의하십시오.
 
