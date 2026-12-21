@@ -29,14 +29,20 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55f9389c51fd4e1f9aa2475ad999c79f5f7f00df
+source-git-commit: 3fc2ca341785d1b5c03897794c49501b73338c85
 workflow-type: tm+mt
-source-wordcount: '1677'
+source-wordcount: '1836'
 ht-degree: 0%
 ---
 # Adobe Commerce 계정 양도
 
 비즈니스 책임이 변경되면 Adobe Commerce 계정을 새 소유자나 다른 이메일 주소로 전송해야 할 수 있습니다. 이 전송을 수행하려면 계정과 연결된 기본 사용자 이메일을 변경해야 합니다.
+
+>[!NOTE]
+>
+>동일한 조직 내에서 한 사용자에서 다른 사용자로의 표준 라이선스 이전에 대해서만 아래 단계를 사용하십시오.
+>
+>새 계약이나 조직 변경(예: 구조 조정, 합병 또는 인수)이 포함된 경우 [구조 조정으로 인한 라이선스 이전](https://experienceleague.adobe.com/ko/docs/experience-cloud-kcs/kbarticles/ka-25234) 또는 [지원 요청 제출](https://experienceleague.adobe.com/ko/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)을 참조하십시오. Adobe Commerce 지원에서 계정 구조를 평가할 수 있도록 계약 세부 사항을 포함하십시오.
 
 다음 정보는 MAGEID(Adobe Commerce 계정)를 전송하는 프로세스에 대해 설명합니다. 클라우드 인프라 프로젝트 소유권 또는 [!DNL New Relic] 소유권에 대한 Adobe Commerce 변경은 포함되지 않습니다. 클라우드 프로젝트 액세스에 대한 자세한 내용은 _Commerce on Cloud Infrastructure Guide_&#x200B;에서 [사용자 액세스 관리](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/project/user-access)를 참조하십시오.
 
@@ -198,11 +204,14 @@ ht-degree: 0%
 
 새 소유자가 전자 메일 주소를 확인한 후 [마지막 단계](#final-steps)를 계속하면 Adobe Commerce 지원에서 [[!DNL Commerce Marketplace]](https://commercemarketplace.adobe.com/) 프로필과 같은 계정 레코드를 업데이트할 수 있습니다.
 
-## 계정 이체에 대한 도움이 필요합니다?**
+## 계정 이체에 대한 도움이 필요하십니까?
 
-위의 전송 유형 중 귀하의 상황과 일치하는 것이 없거나 현재 소유자의 이메일 주소에 액세스할 수 없는 경우 Adobe Commerce 지원 티켓을 제출하십시오.
+다음 중 한 가지에 해당하는 경우 Adobe Commerce 지원 티켓을 제출합니다.
+* 라이선스 이전에는 구조 조정, 재구성, 합병 또는 인수와 같은 새로운 계약 또는 조직 변경이 포함됩니다. 자세한 내용은 [구조 조정으로 인한 라이선스 전송](https://experienceleague.adobe.com/ko/docs/experience-cloud-kcs/kbarticles/ka-25234)을 참조하십시오.
+* 위의 전송 유형 중 귀하의 상황과 일치하는 것이 없습니다.
+* 현재 소유자의 이메일 주소에 액세스할 수 없으며 IT 팀에서 이메일 전달을 설정할 수 없습니다.
 
-요청에서 적용되지 않는 전송 유형과 현재 소유자의 이메일에 액세스할 수 있는지 설명합니다. 현재 및 새 소유자의 MAGEID, Adobe ID 및 관련 이메일 주소(아는 경우)를 포함합니다. Adobe 지원 팀에서 상황을 검토하고 다음 단계에 대해 조언할 수 있습니다.
+[지원 요청](https://experienceleague.adobe.com/ko/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)에서 전송이 표준 전송 유형을 벗어나는 이유를 설명합니다. 알고 있는 경우 현재 및 새 소유자에 대한 MAGEID, Adobe ID 및 관련 이메일 주소와 함께 보유한 계약 세부 사항을 포함합니다.
 
 ## 최종 단계
 
