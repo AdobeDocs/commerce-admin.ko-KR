@@ -3,7 +3,7 @@ title: 회사 계정 관리
 description: 회사 페이지와 그리드에서 사용할 수 있는 도구를 사용하여 Adobe Commerce 스토어의 회사 계정을 관리하는 방법을 알아봅니다.
 exl-id: 9e125fc2-d20e-463e-a391-582fa0bcb68d
 feature: B2B, Companies, Configuration
-last-update: 2026-10-01
+last-update: 2026-12-19
 TQID: 'https://experienceleague.adobe.com/a4IAHlQLzc9pX6V2z8V9nLUaWToWizjdOomV7TfS7to'
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
+source-git-commit: ad142d8727c7a0f9e1aad823bb595fb857580278
 workflow-type: tm+mt
 source-wordcount: '2804'
 ht-degree: 0%
