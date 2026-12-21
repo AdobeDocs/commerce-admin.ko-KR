@@ -43,7 +43,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->이 기능은 [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview)을(를) 통해 Adobe Commerce과 통합된 **클라우드 또는 온-프레미스**&#x200B;에서 사용할 수 있습니다.
+>이 기능은 [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/overview)을(를) 통해 Adobe Commerce과 통합된 **클라우드 또는 온-프레미스**&#x200B;에서 사용할 수 있습니다.
 
 범주 속성은 카탈로그의 범주를 설명하는 데 사용되는 추가 필드입니다. 예를 들어 카테고리 자막 또는 요약에 대한 필드를 추가할 수 있습니다. 저장소 구성은 범주를 구성할 때 사용할 수 있는 특성을 정의합니다.
 
