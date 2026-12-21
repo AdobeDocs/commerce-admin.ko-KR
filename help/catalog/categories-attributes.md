@@ -56,7 +56,7 @@ ht-degree: 0%
 
 ## 범주 속성 관리
 
-_[!UICONTROL Category Attributes]_페이지에 범주에 사용할 수 있는 특성이 표시됩니다.
+_[!UICONTROL Category Attributes]_&#x200B;페이지에 범주에 사용할 수 있는 특성이 표시됩니다.
 
 ![범주 특성 표](./assets/category-attributes-grid.png){width="600" zoomable="yes"}
 
@@ -71,7 +71,7 @@ _[!UICONTROL Category Attributes]_페이지에 범주에 사용할 수 있는 �
 
 {style="table-layout:auto"}
 
-[필터 컨트롤](../getting-started/admin-grid-controls.md)을 사용하여 표에서 범주 특성을 찾습니다. 특성을 관리하려면 _[!UICONTROL Action]_열의&#x200B;**[!UICONTROL Select]**메뉴를 사용합니다.
+[필터 컨트롤](../getting-started/admin-grid-controls.md)을 사용하여 표에서 범주 특성을 찾습니다. 특성을 관리하려면 _[!UICONTROL Action]_&#x200B;열의&#x200B;**[!UICONTROL Select]**&#x200B;메뉴를 사용합니다.
 
 ## 범주 속성 만들기
 
