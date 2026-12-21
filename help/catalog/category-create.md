@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b9626700040bdf9de5aa9a987dec28a08243a9e1
+source-git-commit: f9328d84176d537c56109420039f13ef196f869f
 workflow-type: tm+mt
-source-wordcount: 1165
+source-wordcount: '1278'
 ht-degree: 0%
-
 ---
-
 # 범주 만들기
 
 카탈로그의 범주 구조는 루트가 맨 위에 있는 거꾸로 된 트리와 같습니다. 트리의 각 섹션은 확장 및 축소할 수 있습니다. 비활성화되거나 숨겨진 모든 카테고리가 회색으로 표시됩니다. 첫 번째 수준([루트](category-root.md) 아래)의 범주는 일반적으로 [기본 메뉴](navigation-top.md)에 옵션으로 나타납니다. 구성에 설정된 최대 메뉴 깊이에 따라 필요한 만큼 추가 하위 범주를 만들 수 있습니다. 범주를 트리의 다른 위치로 드래그하여 놓을 수 있습니다. 페이지 상단에 있는 카테고리 이름 뒤에 카테고리 ID 번호가 괄호 안에 표시됩니다.
@@ -55,7 +53,7 @@ ht-degree: 0%
 
 ### 범주 구조
 
-메인 메뉴의 카테고리 구조는 고객 경험과 성능에 영향을 줄 수 있습니다. 가장 좋은 방법은 하나 이상의 가장 중요한 최상위 카테고리를 식별하고, 동일한 이름의 다른 카테고리가 있는 것을 피하는 것입니다. 예를 들어, `Clothing/Kids`, `Shoes/Kids`, `Accessories/Kids`과(와) 같은 서로 다른 부서에 &quot;아이들&quot;에 대한 여러 범주가 구성되어 있지 않습니다. 최상위 수준의 상위 범주 `Kids`을(를) 만든 다음 필요에 따라 하위 범주를 만드는 것이 더 효율적일 수 있습니다. 카테고리 구조와 일관되도록 하고 카탈로그의 모든 제품 유형에 동일한 접근 방식을 사용하십시오.
+메인 메뉴의 카테고리 구조는 고객 경험과 성능에 영향을 줄 수 있습니다. 가장 좋은 방법은 하나 이상의 가장 중요한 최상위 범주를 식별하고, 같은 이름의 다른 범주를 보유하는 것을 피하는 것입니다. 예를 들어, `Clothing/Kids`, `Shoes/Kids`, `Accessories/Kids`과(와) 같은 서로 다른 부서에 &quot;아이들&quot;에 대한 여러 범주가 구성되어 있지 않습니다. 최상위 수준의 상위 범주 `Kids`을(를) 만든 다음 필요에 따라 하위 범주를 만드는 것이 더 효율적일 수 있습니다. 카테고리 구조와 일관되도록 하고 카탈로그의 모든 제품 유형에 동일한 접근 방식을 사용하십시오.
 
 ### 비즈니스 규칙 및 자동화
 
@@ -65,7 +63,7 @@ ht-degree: 0%
 - `[Category Path: Men/Shirts/Polos]`
 - `[Child Category: Polos]`
 
-다음과 같은 범주형 관계를 명확하게 정의하는 것이 중요합니다.
+다음과 같이 범주형 관계를 명확하게 정의하는 것이 중요합니다.
 
 - 상위 범주
 - 하위 범주
@@ -219,7 +217,26 @@ ht-degree: 0%
 
    ![범주 권한](./assets/category-create-permissions.png){width="600" zoomable="yes"}
 
-## 8단계: 디자인 설정 완료
+## 8단계: 사용자 지정 속성 값 할당
+
+>[!NOTE]
+>
+>이 기능은 [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/overview)을(를) 통해 Adobe Commerce과 통합된 **클라우드 또는 온-프레미스**&#x200B;에서 사용할 수 있습니다.
+
+범주 속성은 카탈로그의 범주를 설명하는 필드입니다. 예를 들어 카테고리에 자막 또는 요약이 있을 수 있습니다. 범주를 구성할 때 사용할 수 있는 특성은 저장소 보기 구성에 의해 결정됩니다.
+이러한 특성을 만들고 관리하는 방법에 대한 자세한 내용은 [범주 특성](categories-attributes.md)을 참조하세요.
+
+1. **[!UICONTROL Custom Attributes]** 섹션에서 ![확장 선택기](../assets/icon-display-expand.png)를 확장합니다.
+
+1. 각 속성에 대한 값을 입력하거나 선택합니다.
+
+   - [!UICONTROL Text Field] 또는 [!UICONTROL Text Area]에 텍스트를 입력하십시오.
+   - [!UICONTROL Yes/No] 특성에 대해 `Yes` 또는 `No`을(를) 선택하십시오.
+   - [!UICONTROL Date] 특성에 대한 날짜를 입력하거나 선택하십시오.
+
+1. **[!UICONTROL Save]**&#x200B;을(를) 클릭합니다.
+
+## 9단계: 디자인 설정 완료
 
 1. **[!UICONTROL Design]** 섹션에서 ![확장 선택기](../assets/icon-display-expand.png)를 확장합니다.
 

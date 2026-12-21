@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerce 및 Magento Open Source 관리자와 전�
 breadcrumb-title: 카탈로그 관리
 role: Admin, Leader, User
 feature: Catalog Management
-source-git-commit: 0e60b2175ace55a37507a68444b5afca807cb631
+source-git-commit: 184109937d7d58d15dcd6658dce6f6a298e335d9
 workflow-type: tm+mt
-source-wordcount: '250'
+source-wordcount: '252'
 ht-degree: 1%
 ---
 
@@ -31,6 +31,7 @@ ht-degree: 1%
     + [검색어 관리](search-terms.md)
 + 카테고리 {#categories}
   + [카테고리 개요](categories.md)
+  + [범주 속성](categories-attributes.md)
   + [루트 범주 및 계층](category-root.md)
   + [숨겨진 범주](category-hidden.md)
   + 범주 만들기 및 업데이트 {#create}

@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a3817847081e56272e3677dede02d992e760a2d4
+source-git-commit: 141c7ead6ed329ad6754227ab978abd9d6e44328
 workflow-type: tm+mt
-source-wordcount: 215
-ht-degree: 3%
-
+source-wordcount: '255'
+ht-degree: 2%
 ---
-
 # 카테고리 개요
 
 제품을 카탈로그에 추가하기 전에 카탈로그의 기본 범주 구조를 설정해야 합니다. 제품을 0개 이상의 카테고리에 할당할 수 있습니다. 일반적으로 카테고리는 제품이 카탈로그에 추가되기 전에 미리 만들어집니다. 그러나 제품을 만드는 동안 _즉시_ 범주를 추가할 수도 있습니다. 카탈로그의 범주 구조는 스토어의 메인 메뉴([위쪽 탐색](navigation-top.md))에 반영됩니다.
@@ -56,6 +54,8 @@ ht-degree: 3%
 >[!NOTE]
 >
 >제한된 관리자는 루트 범주에 액세스할 수 없으며 모든 웹 사이트에 액세스할 수 없는 경우 하위 범주를 만들 수 없습니다.
+
+범주 속성은 카탈로그의 범주를 설명하는 데 사용할 수 있는 추가 필드를 제공합니다. 범주를 구성할 때 사용할 수 있는 속성은 저장소 보기 구성의 일부로 만들어지고 관리됩니다. 자세한 내용은 [범주 특성](categories-attributes.md)을 참조하세요.
 
 ## 리소스 문제 해결
 
