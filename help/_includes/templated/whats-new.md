@@ -1,7 +1,7 @@
 ---
-source-git-commit: aca1cdcd0ae29b9b6679e2afe8207af6c9200f7d
+source-git-commit: ca667aa61b9c20d87b18218fd3147163c13cd7a8
 workflow-type: tm+mt
-source-wordcount: '728'
+source-wordcount: '629'
 ht-degree: 1%
 ---
 # 새로운 기능 템플릿
@@ -21,5 +21,3 @@ ht-degree: 1%
 | 저장소 크레딧을 관리할 수 있는 관리자 사용자를 제어하기 위해 [저장소 크레딧 역할 리소스](https://experienceleague.adobe.com/ko/docs/commerce-admin/customers/customer-accounts/store-credit/store-credit-using#store-credit-role-resources)를 추가했습니다. | 주요 업데이트 | [2026년 10월 29일](https://github.com/AdobeDocs/commerce-admin.en/commit/72b270ab3fd062fab4268bd4667d61ccab4d8676) |
 | 통합 셸 인터페이스에 대한 관리 사용 안내서를 업데이트했습니다.<br/>- SaaS 전용 앱 관리 항목을 포함하는 [관리 사이드바](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/admin/tools/admin-menu) 참조를 포함하여 안내서 전체의 탐색 지침을 수정하고 스크린샷을 새로 고쳤습니다.<br/>- 제품 이미지 워터마크 및 트랜잭션 이메일을 포함하여 Adobe Commerce as a Cloud Service에 대한 [콘텐츠 및 디자인 기능](https://experienceleague.adobe.com/ko/docs/commerce-admin/content-design/guide-overview)을 명확하게 수정했습니다. | 주요 업데이트 | [2026년 10월 27일](https://github.com/AdobeDocs/commerce-admin.en/commit/d6950d5fa02a2b50e3b481afe36f232da35560b5) |
 | Adobe Commerce as a Cloud Service 고객을 위한 새로운 Commerce 관리 인터페이스인 Adobe 통합 환경의 [Commerce 관리](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/admin/admin-unified-experience)에 대한 설명서를 추가했습니다. 이 설명서에서는 업데이트된 Commerce 관리 탐색 메뉴 및 Adobe 통합 경험 인터페이스를 사용하고, 조직, 제품 및 인스턴스를 전환하고, 공유 탐색, 도움말, 알림 및 계정 컨트롤을 사용하는 방법에 대해 설명합니다. | 새 주제 | [2026년 10월 26일](https://github.com/AdobeDocs/commerce-admin.en/commit/2e3b71207ddf49a1b80661f4174a8e892a361e61) |
-| 사용 가능한 GitHub 참조를 사용하여 구성 요소별로 그룹화된 [B2B 릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce-admin/b2b/release-notes)에 Adobe Commerce B2B 1.5.4-alpha1 고정 문제 세부 정보가 추가되었습니다. | 릴리스 정보 | [2026년 10월 13일](https://github.com/AdobeDocs/commerce-admin.en/commit/1e12f5ec4271d0f11872bfca56e73efa843aba82) |
-| Adobe IMS를 통해 카탈로그 보강에 로그인하는 방법에 대한 지침과 함께 [카탈로그 보강](https://experienceleague.adobe.com/ko/docs/commerce-admin/catalog/products/catalog-enrichment)을(를) 업데이트하고, Commerce IMS 조직과 Adobe Brand Visibility 권한을 보유한 조직 간의 구분을 명확히 했으며, 스크린샷을 새로 고쳤습니다. | 주요 업데이트 | [2026년 10월 13일](https://github.com/AdobeDocs/commerce-admin.en/commit/071b39214ebbd52a656e2f9278dc6696455cb856) |
