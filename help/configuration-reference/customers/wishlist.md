@@ -29,9 +29,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 6a973605e6ddafea6237509e28d0b42b699d3355
 workflow-type: tm+mt
-source-wordcount: '249'
+source-wordcount: '288'
 ht-degree: 3%
 ---
 # [!UICONTROL Customers] > [!UICONTROL Wish List]
@@ -46,12 +46,13 @@ ht-degree: 3%
 
 ![일반 옵션](./assets/wishlist-general-options.png)<!-- zoom -->
 
-<!--[General Options](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
+<!--[General Options](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
 
 | 필드 | [범위](../../getting-started/websites-stores-views.md#scope-settings) | 설명 |
 |--- |--- |--- |
 | [!UICONTROL Enabled] | 스토어 뷰 | 스토어에 대한 위시리스트 모듈을 활성화합니다. 옵션: `Yes` / `No` |
 | [!UICONTROL Show in Sidebar] | 스토어 뷰 | 사이드바에서 위시리스트의 가시성을 지정합니다. <br/>옵션: `Yes` / `No` |
+| [!UICONTROL Allow Out-of-Stock Products in Wish Lists] | 웹 사이트 | ![Adobe Commerce](../../assets/adobe-logo.svg)(Adobe Commerce as a Cloud Service만 해당) 구매자가 재고 부족 제품을 희망 목록에 추가할 수 있는지 여부를 결정합니다. 이 설정은 위시리스트 동작에만 영향을 줍니다. 카탈로그 가시성이나 제품 판매성은 변경되지 않습니다. 옵션: `Yes` / `No` |
 | [!UICONTROL Enable Multiple Wish Lists] | 스토어 뷰 | ![Adobe Commerce](../../assets/adobe-logo.svg)(Adobe Commerce만 해당) `Yes`(으)로 설정하면 고객이 여러 위시리스트를 만들고 유지 관리할 수 있습니다. 옵션: `Yes` / `No` |
 | [!UICONTROL Number of Multiple Wish Lists] | 스토어 뷰 | ![Adobe Commerce](../../assets/adobe-logo.svg)(Adobe Commerce만 해당) 여러 개의 위시리스트를 사용하는 경우 은 고객이 계정과 연결할 수 있는 최대 위시리스트 수를 결정합니다. |
 
@@ -61,7 +62,7 @@ ht-degree: 3%
 
 ![공유 옵션](./assets/wishlist-share-options.png)<!-- zoom -->
 
-<!-- [Share Options](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
+<!-- [Share Options](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
 
 | 필드 | [범위](../../getting-started/websites-stores-views.md#scope-settings) | 설명 |
 |--- |--- |--- |
@@ -76,7 +77,7 @@ ht-degree: 3%
 
 ![내 위시리스트 링크](./assets/wishlist-my-wishlist-link.png)<!-- zoom -->
 
-<!--[My Wish List Link](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
+<!--[My Wish List Link](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
 
 | 필드 | [범위](../../getting-started/websites-stores-views.md#scope-settings) | 설명 |
 |--- |--- |--- |
